@@ -1,0 +1,1 @@
+~/isaaclab/isaaclab.sh -p zbot_direct/scripts/list_envs.py
